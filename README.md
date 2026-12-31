@@ -1,41 +1,41 @@
 # WoW Forever addons
 
-Free addons for **World of Warcraft: Forever**. The download links below always give you the newest version, so bookmark this page and come back for updates.
+Free addons for **World of Warcraft: Forever**. The download links below always give you the newest version, so bookmark this page and come back for updates. To see what changed in an update, click **Changes and older versions** next to the addon.
 
-New here? Read [how to install](#how-to-install) first. You don't need a GitHub account.
+New here? Read [how to install](#how-to-install) first. You don't need a GitHub account to download anything.
 
 ## Gold and auction house
 
 | Addon | What it does | Open it with | |
 |---|---|---|---|
-| **[Auction Calc](https://github.com/d3r3kr1988/AuctionCalc)** | Works out what you keep from a sale after the auction house cut. | Coin icon on the minimap | [Download](https://github.com/d3r3kr1988/AuctionCalc/archive/refs/heads/main.zip) |
+| **[Auction Calc](https://github.com/d3r3kr1988/AuctionCalc)** | Works out what you keep from a sale after the auction house cut. | Coin icon on the minimap | [Download](https://github.com/d3r3kr1988/AuctionCalc/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/AuctionCalc/releases)<br>[Request or report](https://github.com/d3r3kr1988/AuctionCalc/issues/new/choose) |
 
 ## Bags and vendors
 
 | Addon | What it does | Open it with | |
 |---|---|---|---|
-| **[BulkBuy](https://github.com/d3r3kr1988/BulkBuy)** | Shift-click a vendor item and buy any amount at once, not just one stack. | `/bulkbuy` | [Download](https://github.com/d3r3kr1988/BulkBuy/archive/refs/heads/main.zip) |
-| **[AltItemCount](https://github.com/d3r3kr1988/AltItemCount)** | Item tooltips show how many of that item your other characters own. | `/aic` | [Download](https://github.com/d3r3kr1988/AltItemCount/archive/refs/heads/main.zip) |
-| **[Low Value Items](https://github.com/d3r3kr1988/LowValueItems)** | Numbers the least valuable items in your bags so you know what to delete first. Ignores quest items. | `/lvi` | [Download](https://github.com/d3r3kr1988/LowValueItems/archive/refs/heads/main.zip) |
-| **[SafetoDelete](https://github.com/d3r3kr1988/SafetoDelete)** | Colors quest items in your bags by how safe they are to delete, and the tooltip says why. | `/std` | [Download](https://github.com/d3r3kr1988/SafetoDelete/archive/refs/heads/main.zip) |
+| **[BulkBuy](https://github.com/d3r3kr1988/BulkBuy)** | Shift-click a vendor item and buy any amount at once, not just one stack. | `/bulkbuy` | [Download](https://github.com/d3r3kr1988/BulkBuy/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/BulkBuy/releases)<br>[Request or report](https://github.com/d3r3kr1988/BulkBuy/issues/new/choose) |
+| **[AltItemCount](https://github.com/d3r3kr1988/AltItemCount)** | Item tooltips show how many of that item your other characters own. | `/aic` | [Download](https://github.com/d3r3kr1988/AltItemCount/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/AltItemCount/releases)<br>[Request or report](https://github.com/d3r3kr1988/AltItemCount/issues/new/choose) |
+| **[Low Value Items](https://github.com/d3r3kr1988/LowValueItems)** | Numbers the least valuable items in your bags so you know what to delete first. Ignores quest items. | `/lvi` | [Download](https://github.com/d3r3kr1988/LowValueItems/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/LowValueItems/releases)<br>[Request or report](https://github.com/d3r3kr1988/LowValueItems/issues/new/choose) |
+| **[SafetoDelete](https://github.com/d3r3kr1988/SafetoDelete)** | Colors quest items in your bags by how safe they are to delete, and the tooltip says why. | `/std` | [Download](https://github.com/d3r3kr1988/SafetoDelete/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/SafetoDelete/releases)<br>[Request or report](https://github.com/d3r3kr1988/SafetoDelete/issues/new/choose) |
 
 ## Leveling and travel
 
 | Addon | What it does | Open it with | |
 |---|---|---|---|
-| **[Mobs to Level](https://github.com/d3r3kr1988/MobsToLevel)** | Estimates how many kills and how much time until your next level. | `/mtl` | [Download](https://github.com/d3r3kr1988/MobsToLevel/archive/refs/heads/main.zip) |
-| **[Will I Level](https://github.com/d3r3kr1988/WillILevel)** | Shows on your XP bar how much XP your finished quests will give when you turn them in. | `/wil` | [Download](https://github.com/d3r3kr1988/WillILevel/archive/refs/heads/main.zip) |
-| **[Quest Log Controls](https://github.com/d3r3kr1988/QuestLogControls)** | Adds expand and collapse buttons to the quest log. | `/qlc` | [Download](https://github.com/d3r3kr1988/QuestLogControls/archive/refs/heads/main.zip) |
-| **[FlightTime](https://github.com/d3r3kr1988/FlightTime)** | Learns how long flights take and shares the times with other players who use it. | `/ft` | [Download](https://github.com/d3r3kr1988/FlightTime/archive/refs/heads/main.zip) |
+| **[Mobs to Level](https://github.com/d3r3kr1988/MobsToLevel)** | Estimates how many kills and how much time until your next level. | `/mtl` | [Download](https://github.com/d3r3kr1988/MobsToLevel/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/MobsToLevel/releases)<br>[Request or report](https://github.com/d3r3kr1988/MobsToLevel/issues/new/choose) |
+| **[Will I Level](https://github.com/d3r3kr1988/WillILevel)** | Shows on your XP bar how much XP your finished quests will give when you turn them in. | `/wil` | [Download](https://github.com/d3r3kr1988/WillILevel/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/WillILevel/releases)<br>[Request or report](https://github.com/d3r3kr1988/WillILevel/issues/new/choose) |
+| **[Quest Log Controls](https://github.com/d3r3kr1988/QuestLogControls)** | Adds expand and collapse buttons to the quest log. | `/qlc` | [Download](https://github.com/d3r3kr1988/QuestLogControls/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/QuestLogControls/releases)<br>[Request or report](https://github.com/d3r3kr1988/QuestLogControls/issues/new/choose) |
+| **[FlightTime](https://github.com/d3r3kr1988/FlightTime)** | Learns how long flights take and shares the times with other players who use it. | `/ft` | [Download](https://github.com/d3r3kr1988/FlightTime/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/FlightTime/releases)<br>[Request or report](https://github.com/d3r3kr1988/FlightTime/issues/new/choose) |
 
 ## Combat and gear
 
 | Addon | What it does | Open it with | |
 |---|---|---|---|
-| **[Enemy Swing Timer](https://github.com/d3r3kr1988/EnemySwingTimer)** | Shows on each enemy's nameplate when it will swing at you next. | `/est` | [Download](https://github.com/d3r3kr1988/EnemySwingTimer/archive/refs/heads/main.zip) |
-| **[BiS List](https://github.com/d3r3kr1988/BiSList)** | Best in slot lists, with an item's rank shown on its tooltip. Covers Affliction Warlock, Shadow and Discipline Priest, Combat Rogue and Arms Warrior. | `/bis` | [Download](https://github.com/d3r3kr1988/BiSList/archive/refs/heads/main.zip) |
-| **[Shard Pulse](https://github.com/d3r3kr1988/ShardPulse)** | Warlocks: announce summons, collect the 123s in order and summon with one click. Also counts Soul Shards. | `/shard` | [Download](https://github.com/d3r3kr1988/ShardPulse/archive/refs/heads/main.zip) |
-| **[StealthRange](https://github.com/d3r3kr1988/StealthRange)** | Rogues and druids: a green-to-red light on enemy nameplates shows when to stealth. | `/sr` | [Download](https://github.com/d3r3kr1988/StealthRange/archive/refs/heads/main.zip) |
+| **[Enemy Swing Timer](https://github.com/d3r3kr1988/EnemySwingTimer)** | Shows on each enemy's nameplate when it will swing at you next. | `/est` | [Download](https://github.com/d3r3kr1988/EnemySwingTimer/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/EnemySwingTimer/releases)<br>[Request or report](https://github.com/d3r3kr1988/EnemySwingTimer/issues/new/choose) |
+| **[BiS List](https://github.com/d3r3kr1988/BiSList)** | Best in slot lists, with an item's rank shown on its tooltip. Covers Affliction Warlock, Shadow and Discipline Priest, Combat Rogue and Arms Warrior. | `/bis` | [Download](https://github.com/d3r3kr1988/BiSList/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/BiSList/releases)<br>[Request or report](https://github.com/d3r3kr1988/BiSList/issues/new/choose) |
+| **[Shard Pulse](https://github.com/d3r3kr1988/ShardPulse)** | Warlocks: announce summons, collect the 123s in order and summon with one click. Also counts Soul Shards. | `/shard` | [Download](https://github.com/d3r3kr1988/ShardPulse/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/ShardPulse/releases)<br>[Request or report](https://github.com/d3r3kr1988/ShardPulse/issues/new/choose) |
+| **[StealthRange](https://github.com/d3r3kr1988/StealthRange)** | Rogues and druids: a green-to-red light on enemy nameplates shows when to stealth. | `/sr` | [Download](https://github.com/d3r3kr1988/StealthRange/archive/refs/heads/main.zip)<br>[Changes and older versions](https://github.com/d3r3kr1988/StealthRange/releases)<br>[Request or report](https://github.com/d3r3kr1988/StealthRange/issues/new/choose) |
 
 ## How to install
 
@@ -51,6 +51,19 @@ New here? Read [how to install](#how-to-install) first. You don't need a GitHub 
 ## How to update
 
 Close the game, delete the addon's old folder from `AddOns`, then install the new one the same way. Your settings are kept, because the game saves them somewhere else.
+
+## Want a feature, or found a problem?
+
+Click **Request or report** next to the addon and pick a form: one is for requesting a feature, the other for reporting a problem or giving feedback. You need a free GitHub account to send one, and anyone can read what you post.
+
+## Need an older version?
+
+If an update gives you trouble, you can go back:
+
+1. Click **Changes and older versions** next to the addon and find the version you want. Each one lists what changed.
+2. Under **Assets**, download the zip named after the addon and version, such as `BulkBuy-1.0.1.zip`. Skip the ones called "Source code".
+3. Close the game and delete the addon's folder from `AddOns`.
+4. Open the zip and copy the addon's folder into `AddOns`. This zip has no `-main` folder.
 
 ## Addon not showing up?
 
